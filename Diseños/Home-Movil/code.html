@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#c49b68",
+                        "background-light": "#fbfaf8",
+                        "background-dark": "#181716",
+                        "charcoal": "#161513",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Serif", "serif"],
+                        "sans": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .serif-text { font-family: 'Noto Serif', serif; }
+        .glass-card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(10px); }
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-charcoal dark:text-gray-100 transition-colors duration-300">
+<!-- Top Navigation -->
+<nav class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">spa</span>
+<h1 class="serif-text text-xl font-bold tracking-tight text-charcoal dark:text-white">EstheticLife<span class="text-primary">.cl</span></h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center p-2 rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">calendar_month</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section: Split Layout for Mobile -->
+<section class="px-6 py-10 flex flex-col gap-10">
+<div class="space-y-6">
+<h2 class="serif-text italic text-4xl leading-[1.1] font-normal text-charcoal dark:text-white">
+                Redefine tu <span class="text-primary">belleza</span> con ciencia y arte.
+            </h2>
+<p class="text-base text-gray-600 dark:text-gray-400 max-w-[85%] leading-relaxed">
+                Resultados naturales y duraderos diseñados por expertos en medicina estética avanzada.
+            </p>
+<div class="flex flex-col gap-3">
+<button class="bg-primary text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 hover:scale-[1.02] transition-transform flex items-center justify-center gap-2">
+                    Ver Tratamientos
+                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+<button class="bg-white dark:bg-zinc-800 text-charcoal dark:text-white font-bold py-4 rounded-xl border border-gray-200 dark:border-zinc-700 hover:bg-gray-50 transition-colors">
+                    Agendar Evaluación
+                </button>
+</div>
+</div>
+<!-- Vertical Video/Image Embed Container -->
+<div class="relative w-full aspect-[9/16] bg-zinc-200 dark:bg-zinc-800 rounded-3xl overflow-hidden shadow-2xl border-4 border-white dark:border-zinc-900 group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Modern aesthetic clinic interior and professional care" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBKMqFAkrvEIfmOJ02o2x2HF6xVYoKysGjK-mUenyxNUCtR7pVncQkEhANRbRJ7wWh2v_nnyh3-4gRxhB7_B7T1-IPE3AqwTSwVVCSRiw6UqdGaqwo2g-S8TBO8PRPWgV3xCymcU6P5jCzw6uTS3mRXp04Lc4CK6WfZKQLBJDvjdLs7Thr4e1xti4crRWoyAnSYxoJkragBo-ny6CMsIfBKc8OEkMS8eanhbN6PeC7kyluE4ZZa4BY5LMDkg2OXq5URJttqPOQSoFM')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-charcoal/60 via-transparent to-transparent"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="size-16 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center border border-white/40">
+<span class="material-symbols-outlined text-white text-4xl">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-6 left-6 text-white">
+<p class="text-xs uppercase tracking-widest font-bold opacity-80 mb-1">Nuestra Clínica</p>
+<p class="serif-text text-xl">Experiencia 5 Estrellas</p>
+</div>
+</div>
+</section>
+<!-- Trust Bar: Brands & Certifications -->
+<section class="bg-white dark:bg-zinc-900 py-8 border-y border-primary/5">
+<p class="text-center text-[10px] uppercase tracking-[0.3em] font-extrabold text-primary mb-6">Marcas &amp; Certificaciones</p>
+<div class="flex overflow-x-auto gap-8 px-6 scrollbar-hide items-center">
+<div class="flex items-center gap-2 grayscale opacity-60 flex-shrink-0">
+<span class="material-symbols-outlined text-3xl">verified</span>
+<span class="font-bold text-lg">Juvederm</span>
+</div>
+<div class="flex items-center gap-2 grayscale opacity-60 flex-shrink-0">
+<span class="material-symbols-outlined text-3xl">shield_with_heart</span>
+<span class="font-bold text-lg">Allergan</span>
+</div>
+<div class="flex items-center gap-2 grayscale opacity-60 flex-shrink-0">
+<span class="material-symbols-outlined text-3xl">workspace_premium</span>
+<span class="font-bold text-lg">FDA Approved</span>
+</div>
+<div class="flex items-center gap-2 grayscale opacity-60 flex-shrink-0">
+<span class="material-symbols-outlined text-3xl">medical_services</span>
+<span class="font-bold text-lg">CE Mark</span>
+</div>
+</div>
+</section>
+<!-- Services Grid: Multi-column elegant layout -->
+<section class="py-16 px-6 bg-background-light dark:bg-background-dark">
+<div class="flex justify-between items-end mb-8">
+<h3 class="serif-text text-3xl font-bold dark:text-white">Tratamientos <br/><span class="text-primary italic font-normal">Destacados</span></h3>
+<span class="material-symbols-outlined text-primary text-4xl">flare</span>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<!-- Treatment Card 1 -->
+<div class="group relative overflow-hidden rounded-2xl aspect-[4/3] shadow-lg">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Facial filler treatment procedure" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAFOOXhz0_KBnwuk1rCLibfjeuGhlhJ5xq8wgSvrzifY43zQ-tfOrUaZ9iUS3Kv9L_1qzSO4n4EwNu0dlPgvWkPCucWRyiEcdyrt6Dwfp2e22s3hF448DGlkshUEeR8t1ZD4iMBokndKM_7ATW2R1ehScCRARu8hlNq4eizz_FlggkhSmP-EH18pPSzAghqTNaCJPz_VyPhiJddAnW4jBU9_FdAz8S6ZRhdpc8Z8VrhOruoXHITUYnBJNpLiWSY3v-TEELmx9Qewcc')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full flex justify-between items-end">
+<div class="text-white">
+<h4 class="serif-text text-xl font-bold">Rellenos Faciales</h4>
+<p class="text-sm opacity-80">Ácido Hialurónico Premium</p>
+</div>
+<button class="bg-white/20 backdrop-blur-md p-2 rounded-full border border-white/40 text-white">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+<!-- Treatment Card 2 -->
+<div class="group relative overflow-hidden rounded-2xl aspect-[4/3] shadow-lg">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Rejuvenation treatment session" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAQwYsSfI9IMWgYVpl0ZLk0Krm5E_dyrK4PxrliZBCduRGarhPukYz1tT_gIUhrcPMQ4kTIP9XAL5rsV5vzjkvrccra0SjSktkgWtZZFMhBO3BjSwRXCn824gsHcdhKf459qSERhGQxiUnwe5MvzomPXUcU1inGX1hN3CaTEVrjbchSRiMdktEdudd2ntzDWoreLwaK7URBM0g5MZz5F5lOkG7MR7j5dRlO8onojeB_ztbu_Z9Ntzdkqeaz1po4xDr9Z3PnKebCHBo')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full flex justify-between items-end">
+<div class="text-white">
+<h4 class="serif-text text-xl font-bold">Bioestimuladores</h4>
+<p class="text-sm opacity-80">Lifting sin cirugía</p>
+</div>
+<button class="bg-white/20 backdrop-blur-md p-2 rounded-full border border-white/40 text-white">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-16 px-6 bg-[#f3efea] dark:bg-zinc-900/50">
+<div class="text-center mb-10">
+<div class="flex justify-center gap-1 mb-3">
+<span class="material-symbols-outlined text-[#f4b400] fill-[1]">star</span>
+<span class="material-symbols-outlined text-[#f4b400] fill-[1]">star</span>
+<span class="material-symbols-outlined text-[#f4b400] fill-[1]">star</span>
+<span class="material-symbols-outlined text-[#f4b400] fill-[1]">star</span>
+<span class="material-symbols-outlined text-[#f4b400] fill-[1]">star</span>
+</div>
+<p class="text-xs font-bold uppercase tracking-widest text-primary">Opiniones en Google</p>
+</div>
+<div class="overflow-x-auto flex gap-4 scrollbar-hide pb-4">
+<div class="min-w-[280px] bg-white dark:bg-zinc-800 p-8 rounded-2xl shadow-sm border border-primary/5">
+<span class="material-symbols-outlined text-primary/40 text-4xl mb-4">format_quote</span>
+<p class="serif-text text-lg italic text-charcoal dark:text-gray-200 mb-6">"La mejor experiencia que he tenido. El equipo es increíblemente profesional y los resultados muy naturales."</p>
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">MC</div>
+<div>
+<p class="text-sm font-bold">María Constanza</p>
+<p class="text-xs text-gray-500">Paciente Verificada</p>
+</div>
+</div>
+</div>
+<div class="min-w-[280px] bg-white dark:bg-zinc-800 p-8 rounded-2xl shadow-sm border border-primary/5">
+<span class="material-symbols-outlined text-primary/40 text-4xl mb-4">format_quote</span>
+<p class="serif-text text-lg italic text-charcoal dark:text-gray-200 mb-6">"Ambiente de lujo y atención personalizada. Me sentí segura durante todo el tratamiento."</p>
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">JP</div>
+<div>
+<p class="text-sm font-bold">Javier Palma</p>
+<p class="text-xs text-gray-500">Paciente Verificado</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer & Contact Section -->
+<footer class="pt-16 pb-32 px-6 bg-white dark:bg-zinc-950 border-t border-primary/10">
+<div class="mb-10">
+<h3 class="serif-text text-2xl font-bold mb-6 dark:text-white">Encuéntranos</h3>
+<div class="w-full h-56 bg-gray-100 dark:bg-zinc-800 rounded-2xl overflow-hidden mb-6 relative group">
+<div class="absolute inset-0 bg-cover bg-center grayscale" data-location="Santiago, Chile" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBRbSSNbRzJyhSyhkiybPRikDIUkRlS5eQS_SP4fvTHC6DKmflzqteNwFvlcAf_GW5LsYoqz_Op1fknSbB6H5Vo1IHa4X6puixaGAIz30QsbcrU2TNgDcO-L4nVMEe03X9F-EQ8GWu6fkwDsLVZdj5MnxaJVqyypHRHDxsSs8k563_9TDx3ZdRYpU6oUo_EfPW8Zhmj4H0eVtR1Gv4LTMWXYERP-yWsGooTZUBT9ekjpkzvUuC9CgTrNDYQgqup929BIScuLWLrhKk')"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-primary p-3 rounded-full shadow-xl">
+<span class="material-symbols-outlined text-white">location_on</span>
+</div>
+</div>
+<div class="absolute bottom-4 left-4 right-4 bg-white/90 dark:bg-zinc-900/90 backdrop-blur-sm p-3 rounded-xl text-center text-xs font-bold border border-primary/20">
+                    Av. Las Condes 1234, Oficina 502, Santiago
+                </div>
+</div>
+<div class="space-y-4">
+<a class="flex items-center gap-4 p-4 rounded-xl bg-background-light dark:bg-zinc-900 border border-primary/5" href="#">
+<span class="material-symbols-outlined text-primary">call</span>
+<div>
+<p class="text-xs text-gray-500 uppercase tracking-tighter">Llámanos</p>
+<p class="font-bold">+56 9 1234 5678</p>
+</div>
+</a>
+<a class="flex items-center gap-4 p-4 rounded-xl bg-background-light dark:bg-zinc-900 border border-primary/5" href="#">
+<span class="material-symbols-outlined text-primary">mail</span>
+<div>
+<p class="text-xs text-gray-500 uppercase tracking-tighter">Escríbenos</p>
+<p class="font-bold">contacto@estheticlife.cl</p>
+</div>
+</a>
+</div>
+</div>
+<div class="text-center pt-8 border-t border-primary/5">
+<h4 class="serif-text font-bold mb-2 text-primary">EstheticLife</h4>
+<p class="text-[10px] text-gray-400 uppercase tracking-[0.2em] font-bold">© 2024 Belleza Natural &amp; Profesionalismo</p>
+</div>
+</footer>
+<!-- Bottom Tab Bar Navigation -->
+<div class="fixed bottom-6 left-6 right-6 bg-charcoal/90 dark:bg-zinc-900/90 backdrop-blur-xl h-16 rounded-full flex items-center justify-around px-4 shadow-2xl border border-white/10 z-[60]">
+<button class="flex flex-col items-center justify-center gap-1 text-primary">
+<span class="material-symbols-outlined font-variation-fill-1">home</span>
+<span class="text-[10px] font-bold">Inicio</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">face</span>
+<span class="text-[10px] font-bold">Servicios</span>
+</button>
+<div class="relative -top-4">
+<button class="size-14 bg-primary rounded-full flex items-center justify-center text-white shadow-lg shadow-primary/30 ring-4 ring-background-light dark:ring-background-dark">
+<span class="material-symbols-outlined text-2xl">calendar_add_on</span>
+</button>
+</div>
+<button class="flex flex-col items-center justify-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">reviews</span>
+<span class="text-[10px] font-bold">Reseñas</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">near_me</span>
+<span class="text-[10px] font-bold">Mapa</span>
+</button>
+</div>
+</body></html>
